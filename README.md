@@ -63,7 +63,7 @@ Read-Host "回车退出"
 
 ### 运行（管理员PowerShell）
 ```powershell
-cd C:\Users\C\Downloads
+cd C:\Users\？？？\Downloads
 Set-ExecutionPolicy Bypass -Scope Process
 .\uuycfix_bin.ps1 -BinDir "C:\Program Files\Netease\GameViewer\bin"
 ```
